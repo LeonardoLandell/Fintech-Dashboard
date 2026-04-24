@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+.menu {
+  display: flex;
+  gap: 1rem;
+  background-color: #1f2937;
+  padding: 1rem;
+  justify-content: center;
+}
+
+.menu a {
+  color: #f3f4f6;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  color: #10b981;
+}
+
+/* animações globais */
+.fade-in {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
