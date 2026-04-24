@@ -31,7 +31,9 @@ export default function Home() {
       <footer className="home-footer">
         <p>
           © 2026 Fintech Dashboard |{" "}
-          <a href="https://github.com/seu-repo">GitHub</a>
+          <a href="https://github.com/LeonardoLandell/Fintech-Dashboard">
+            GitHub
+          </a>
         </p>
       </footer>
     </main>
