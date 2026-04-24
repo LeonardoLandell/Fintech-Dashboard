@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📊 Fintech Dashboard
 
-## Getting Started
+Fintech Dashboard é uma aplicação em Next.js que apresenta dados financeiros de forma clara e interativa. Inclui um painel atual com desempenho em tempo real e um painel futuro com projeções em cenários conservador, moderado e agressivo. Design moderno, responsivo e ideal para portfólio.
 
-First, run the development server:
+## 🚀 Tecnologias
+
+- Next.js
+- React
+- Chart.js
+- React Icons
+- CSS puro
+
+## ▶️ Como rodar localmente
 
 ```bash
+git clone https://github.com/seu-usuario/fintech-dashboard.git
+cd fintech-dashboard
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📸 Screenshots
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Página Inicial
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+![Página Inicial](public/home.png)
 
-## Learn More
+### Dashboard Atual
 
-To learn more about Next.js, take a look at the following resources:
+![Dashboard Atual](public/atual.png)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Dashboard Futuro
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+![Dashboard Futuro](public/futuro.png)
