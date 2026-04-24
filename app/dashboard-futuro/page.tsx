@@ -25,12 +25,25 @@ ChartJS.register(
   Legend,
 );
 
+// Tipagem dos cenários
+type Cenario = "conservador" | "moderado" | "agressivo" | "geral";
+
 export default function DashboardFuturo() {
-  const [cenario, setCenario] = useState("geral");
+  const [cenario, setCenario] = useState<Cenario>("geral");
 
   const labels = ["2026", "2027", "2028", "2029", "2030"];
 
-  const datasets = {
+  // Tipagem dos datasets
+  const datasets: Record<
+    Cenario,
+    {
+      label: string;
+      data: number[];
+      borderColor: string;
+      backgroundColor: string;
+      tension: number;
+    }[]
+  > = {
     conservador: [
       {
         label: "Conservador - Rendimentos",
@@ -109,7 +122,16 @@ export default function DashboardFuturo() {
     datasets: datasets[cenario],
   };
 
-  const tabela = {
+  // Tipagem da tabela
+  const tabela: Record<
+    Cenario,
+    {
+      ganhos: string;
+      perdas: string;
+      tempoGanhos: string;
+      tempoInvest: string;
+    }
+  > = {
     conservador: {
       ganhos: "5-7%",
       perdas: "1-2%",
